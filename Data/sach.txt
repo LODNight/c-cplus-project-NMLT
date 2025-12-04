@@ -1,0 +1,3 @@
+S001|Lap trinh C co ban|Nguyen Van A|NXB Tre|2022|Lap trinh|20000|20
+S002|Giai tich 1|Tran Thi B|NXB Giao Duc|2010|Toan hoc|15000|20
+S003|Nhap mon SQL|Le Anh C|NXB Lao Dong|2020|CSDL|40000|20
